@@ -4,7 +4,7 @@ This project predicts the selling price of used cars in India based on their spe
 
 The final model is deployed as a Streamlit web application.
 
-🔗 **Live App**: [https://secondhandcarpriceprediction.streamlit.app](https://secondhandcarpriceprediction.streamlit.app)
+🔗 **Live App**: [https://secondhandcarpriceprediction.streamlit.app](https://second-hand-car-price-prediction-kyx9desnovk5u7ybapb35u.streamlit.app/)
 
 ---
 
